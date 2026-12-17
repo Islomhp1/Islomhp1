@@ -1,53 +1,60 @@
-<h1 align="center">Salom, men Islom Boboqulov 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Junior frontend dasturchi</b> — HTML, CSS va JavaScript asosida toza, tez va qulay interfeyslar yaratishni o'rganyapman.
-</p>
+<h1>👋 Salom, men Islom Boboqulov</h1>
 
----
+<a href="https://github.com/Islomhp1">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Junior+Frontend+Developer;Learning+React;Learn.+Build.+Improve." alt="Junior Frontend Developer — Learning React" />
+</a>
 
-## 👨‍💻 Men haqimda
+<p>G‘oyadan interfeysgacha — har kuni bir qadam oldinga. 🚀</p>
 
-- 🎯 Frontend yo'nalishida rivojlanyapman, hozircha **junior (o'rganuvchi)** darajadaman
-- 📚 6 oydan ortiq vaqtdan beri HTML, CSS va JavaScript o'rganaman
-- ⚛️ Hozir **React**ni o'rganyapman — komponentlar, props va state bilan ishlash
-- 💡 Maqsadim: har bir loyihada oldingisidan tozaroq va tushunarli kod yozish
-- 🧩 Kichik amaliy loyihalar orqali bilimni mustahkamlayman
+<a href="https://github.com/Islomhp1?tab=repositories"><img src="https://img.shields.io/badge/Projects-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub loyihalarim" /></a>
+<img src="https://img.shields.io/badge/Learning-React-61DAFB?style=for-the-badge&logo=react&logoColor=0D1117" alt="React o‘rganyapman" />
 
----
-
-## 🛠️ Texnologiyalar
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-o'rganyapman-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React — o'rganyapman" />
-</p>
-
-| Texnologiya | Holat |
-|---|---|
-| HTML5 | Ishlayman — asosiy |
-| CSS3 | Ishlayman — asosiy (Flexbox, Grid, responsive) |
-| JavaScript | Ishlayman — o'rganish davom etmoqda |
-| React | O'rganyapman — boshlang'ich daraja |
+</div>
 
 ---
 
+## ⚡ Men haqimda
 
+> Soddalik, qulaylik va toza kod — frontend rivojlanishimning asosiy yo‘nalishlari.
+
+- 💻 Junior frontend dasturchiman.
+- 🌱 HTML, CSS va JavaScript bo‘yicha bilimlarimni mustahkamlayapman.
+- ⚛️ Hozir React: komponentlar, props va state bilan ishlashni o‘rganyapman.
+- 🎯 Maqsadim — tez, responsive va foydalanishga qulay interfeyslar yaratish.
+
+## 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML5, CSS3, JavaScript va React" />
+</div>
+
+| 💡 Asosiy texnologiyalar | 📚 Hozir o‘rganyapman |
+| :--- | :--- |
+| HTML5 · CSS3 · JavaScript | React · Komponentlar · Props · State |
+| Flexbox · Grid · Responsive dizayn | JavaScript bo‘yicha chuqurroq bilimlar |
+
+## 📂 Loyihalar
+
+| Repo | Yo‘nalish |
+| :--- | :--- |
+| 🛒 [OnlineStore](https://github.com/Islomhp1/OnlineStore) | Online do‘kon |
+| 🐍 [Snake vs AI v3](https://github.com/Islomhp1/Snake-vs-AI-v3) | Snake o‘yin loyihasi |
+| 🎨 [Icon Navbar CSS](https://github.com/Islomhp1/icon-navbar-css) | CSS navigatsiya (fork) |
+
+[**Barcha repozitoriylar →**](https://github.com/Islomhp1?tab=repositories)
 
 ---
 
+<div align="center">
 
+### 🤝 Bog‘lanish
 
----
+<a href="https://github.com/Islomhp1"><img src="https://img.shields.io/badge/Islomhp1-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Islomhp1" /></a>
 
-## 📫 Bog'lanish
+<br /><br />
 
-Hozircha men bilan faqat GitHub orqali bog'lanishingiz mumkin:
+<em>Learn. Build. Improve. Repeat.</em>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Islomhp1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Islomhp1)
-
----
-
-<p align="center"><i>Har kuni kichik bo'lsa ham bir qadam oldinga. 🚀</i></p>
+</div>
