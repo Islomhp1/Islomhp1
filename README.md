@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="https://raw.githubusercontent.com/Islomhp1/Islomhp1/efb23a3ab8ef9812d106d339d17ec1fcdd77a157/name-decode.svg" alt="Islom Boboqulov" width="560" /></h1>
+<h1><img src="https://raw.githubusercontent.com/Islomhp1/Islomhp1/d06231b9690d0ec505863f4a5096562a26035fd7/name-decode.svg" alt="Islom Boboqulov" width="560" /></h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1500&color=B8C1CC&center=true&vCenter=true&width=480&lines=Web+Developer;Frontend+%26+Backend;Design.+Code.+Build." alt="Web Developer — Frontend & Backend" />
 
