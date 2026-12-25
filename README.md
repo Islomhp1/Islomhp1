@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Islom Boboqulov</h1>
+<h1><img src="./name-glitch.svg" alt="Islom Boboqulov" width="640" /></h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1500&color=B8C1CC&center=true&vCenter=true&width=480&lines=Web+Developer;Frontend+%26+Backend;Design.+Code.+Build." alt="Web Developer — Frontend & Backend" />
 
