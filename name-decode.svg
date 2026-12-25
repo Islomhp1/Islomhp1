@@ -10,6 +10,13 @@
     <linearGradient id="edge"><stop stop-color="#c7a571" stop-opacity="0"/><stop offset=".5" stop-color="#e7ca98"/><stop offset="1" stop-color="#c7a571" stop-opacity="0"/></linearGradient>
     <text id="letters" x="282" y="51" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" letter-spacing="4.2">ISLOM BOBOQULOV</text>
     <clipPath id="face"><use href="#letters"/></clipPath>
+    <clipPath id="band0"><rect y="0" width="560" height="33"/></clipPath>
+    <clipPath id="band1"><rect y="33" width="560" height="3"/></clipPath>
+    <clipPath id="band2"><rect y="36" width="560" height="4"/></clipPath>
+    <clipPath id="band3"><rect y="40" width="560" height="2"/></clipPath>
+    <clipPath id="band4"><rect y="42" width="560" height="5"/></clipPath>
+    <clipPath id="band5"><rect y="47" width="560" height="2"/></clipPath>
+    <clipPath id="band6"><rect y="49" width="560" height="39"/></clipPath>
   </defs>
   <style>
     .base{fill:url(#silver)}
@@ -21,9 +28,34 @@
     @keyframes open{from{transform:scaleX(.05);opacity:0}to{transform:scaleX(1);opacity:1}}
     @media(prefers-color-scheme:light){.base{fill:#29374c}.gleam{opacity:.46}}
     @media(prefers-reduced-motion:reduce){.title,.gleam,.rule{animation:none}.gleam{display:none}}
+    .cut{animation:tear 5.4s cubic-bezier(.32,0,.2,1) infinite;animation-delay:var(--lag)}
+    .ghost{opacity:0;animation:split 5.4s ease-in-out infinite}
+    @keyframes tear{
+      0%,17%,36%,100%{transform:translateX(0)}
+      20%{transform:translateX(var(--x))}
+      23.5%{transform:translateX(calc(var(--x) * -.62))}
+      27%{transform:translateX(0)}
+      30%{transform:translateX(calc(var(--x) * .48))}
+      32%{transform:translateX(calc(var(--x) * -.2))}
+    }
+    @keyframes split{
+      0%,17%,28%,36%,100%{opacity:0;transform:translateX(0)}
+      20%{opacity:.68;transform:translateX(var(--x))}
+      24%{opacity:.44;transform:translateX(calc(var(--x) * -.75))}
+      31%{opacity:.42;transform:translateX(calc(var(--x) * .65))}
+    }
+    @media(prefers-reduced-motion:reduce){.cut,.ghost{animation:none}}
   </style>
   <g class="title">
-    <use class="base" href="#letters"/>
+    <use class="ghost" style="--x:-3.5px" fill="#45e3ff" href="#letters"/>
+    <use class="ghost" style="--x:3.5px" fill="#ff608c" href="#letters"/>
+    <g clip-path="url(#band0)"><use class="base cut" style="--x:0px;--lag:0ms" href="#letters"/></g>
+    <g clip-path="url(#band1)"><use class="base cut" style="--x:6px;--lag:17ms" href="#letters"/></g>
+    <g clip-path="url(#band2)"><use class="base cut" style="--x:-1px;--lag:34ms" href="#letters"/></g>
+    <g clip-path="url(#band3)"><use class="base cut" style="--x:-8px;--lag:51ms" href="#letters"/></g>
+    <g clip-path="url(#band4)"><use class="base cut" style="--x:1px;--lag:68ms" href="#letters"/></g>
+    <g clip-path="url(#band5)"><use class="base cut" style="--x:4px;--lag:85ms" href="#letters"/></g>
+    <g clip-path="url(#band6)"><use class="base cut" style="--x:0px;--lag:102ms" href="#letters"/></g>
     <g clip-path="url(#face)"><rect class="gleam" width="138" height="80" fill="url(#light)"/></g>
   </g>
   <g class="rule">
